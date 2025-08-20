@@ -1,0 +1,16 @@
+# Editör / IDE
+.vscode/
+.idea/
+
+#Derleme çıktıları
+dist/
+build/
+out/
+
+# Geçici dosyalar
+*.log
+*.tmp
+
+# ortam değişkenleri
+.env
+eof
